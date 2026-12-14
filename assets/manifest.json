@@ -1,0 +1,41 @@
+[
+  {
+    "作者": "Kenney",
+    "来源": "https://opengameart.org/content/sci-fi-sounds",
+    "下载": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "版本": "1.0，2020-10-11",
+    "许可": "CC0 1.0",
+    "原文件夹": "Audio/",
+    "文件": {
+      "doorOpen_000.ogg": "出击",
+      "impactMetal_000.ogg": "受击",
+      "forceField_000.ogg": "升级、改造与胜利",
+      "explosionCrunch_000.ogg": "机体损毁",
+      "laserRetro_000.ogg": "自动攻击"
+    },
+    "修改": "保留文件名及内容，仅运行时调整音量"
+  },
+  {
+    "作者": "本项目使用 OpenAI 图像生成工具",
+    "来源": "本地生成，提示词摘要见 docs/ASSET_RESEARCH.md，无公开网址",
+    "原文件": "exec-519895c3-d7d5-42fa-8271-428ab31f4425.png",
+    "文件": "furnace.png",
+    "许可": "生成内容，适用生成服务条款，非第三方开放许可",
+    "修改": "更名，界面按比例覆盖",
+    "用途": "标题画面"
+  },
+  {
+    "作者": "机械余烬项目",
+    "来源": "项目源码",
+    "文件": [
+      "src/art.js",
+      "src/render.js",
+      "src/ui.js",
+      "src/style.css"
+    ],
+    "原文件": "运行时绘制，无外部原图",
+    "修改": "原创代码",
+    "许可": "随项目使用，未另行开放授权",
+    "用途": "地图、角色、图标、特效、界面"
+  }
+]
